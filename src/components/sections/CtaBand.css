@@ -1,0 +1,127 @@
+/* CtaBand tokens */
+:root {
+    --cta-bg:                   #f6f5f5;
+    --cta-eyebrow-color:        rgba(16, 15, 15, 0.5);
+    --cta-heading-color:        #0a0a0a;
+    --cta-subtext-color:        rgba(12, 8, 8, 0.65);
+    --cta-btn-primary-bg:       #fb2456;
+    --cta-btn-primary-text:     #fff9f9;
+    --cta-btn-primary-hover:    #fffefe;
+    --cta-btn-secondary-border: rgba(251, 6, 75, 0.988);
+    --cta-btn-secondary-hover:  rgba(255, 255, 255, 0.08);
+}
+
+/*
+    Color logic:
+    Page sections:   light gray / white  (#f5f5f3 / #ffffff)
+    CTA band:        mid navy            (#1e3a5f)  ← this file
+    Footer:          deep navy           (#111c2e)
+    Each step is darker — reads as a confident, calm closing sequence.
+*/
+
+/* Section */
+.cta {
+    background-color: var(--cta-bg);
+}
+
+.cta__inner {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 52px 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Eyebrow */
+.cta__eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cta-eyebrow-color);
+    margin: 0 0 12px;
+}
+
+/* Heading */
+.cta__heading {
+    font-size: clamp(20px, 2vw, 28px);
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--cta-heading-color);
+    margin: 0 0 12px;
+}
+
+/* Supporting text */
+.cta__subtext {
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--cta-subtext-color);
+    margin: 0 0 28px;
+    max-width: 480px;
+}
+
+/* Buttons */
+.cta__actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.cta__btn-primary,
+.cta__btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    padding: 0 28px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.cta__btn-primary {
+    color: var(--cta-btn-primary-text);
+    background: var(--cta-btn-primary-bg);
+    border: 1.5px solid transparent;
+}
+
+.cta__btn-primary:hover {
+    background: var(--cta-btn-primary-hover);
+}
+
+.cta__btn-secondary {
+    color: #ed2950;
+    background: transparent;
+    border: 2.5px solid var(--cta-btn-secondary-border);
+}
+
+.cta__btn-secondary:hover {
+    background: var(--cta-btn-secondary-hover);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .cta__inner {
+        padding: 40px 20px;
+    }
+
+    .cta__actions {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .cta__btn-primary,
+    .cta__btn-secondary {
+        width: 100%;
+    }
+}

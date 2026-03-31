@@ -1,0 +1,113 @@
+.services-container {
+  display: flex;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background-color: #ffffff;
+  color: #111827;
+  padding: 20px;
+  min-height: 100vh;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.category-select {
+  margin-bottom: 20px;
+}
+
+.category-select label {
+  display: block;
+  margin-bottom: 8px;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.category-select select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #111827;
+  font-size: 1rem;
+}
+
+.category-select select:focus {
+  outline: 2px solid #7c3aed;
+  outline-offset: 2px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #1f2937;
+}
+
+.sidebar li:hover {
+  background-color: #f3f4f6;
+}
+
+.sidebar .active {
+  background-color: #e6f0ff;
+  color: #2c1a47;
+  font-weight: bold;
+}
+
+/* Main Content */
+.services-content {
+  flex: 1;
+  padding: 30px;
+  background-color: #f9f9f9;
+}
+
+.services-content h2 {
+  margin-bottom: 20px;
+}
+
+/* Grid */
+.services-grid {
+  display: flex;
+  gap: 40px;
+}
+
+/* Card */
+.service-card {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.icon {
+  font-size: 30px;
+}
+
+/* Button */
+.expert-btn {
+  margin-top: 30px;
+  padding: 10px 20px;
+  border: 1px solid #007bff;
+  background: transparent;
+  color: #007bff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.expert-btn:hover {
+  background-color: #007bff;
+  color: white;
+}

@@ -1,25 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import Footer from "./components/layout/Footer";
+import Navbar from "./components/layout/Navbar";
+import CtaBand from "./components/sections/CTABand";
+import HeroSection from "./components/sections/HeroSection";
+import MicrosoftSection from "./components/sections/MicrosoftSection";
+import TrustBar from "./components/sections/TrustBar";
+import WhySharpsys from "./components/sections/WhySharpsys";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+function App(){
+    return(
+        <>
+            <Navbar />
+            <HeroSection />
+            <TrustBar />
+            <WhySharpsys />
+            <MicrosoftSection />
+            <CtaBand />
+            <Footer />
+        </>
+    )
 }
 
 export default App;
